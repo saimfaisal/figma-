@@ -2,9 +2,9 @@ import React from "react";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#FFF6F3] py-16">
-      {/* Left phone */}
-      <div className="hidden md:block absolute left-0 top-1/2 -translate-y-1/2">
+    <section className="  bg-[#FFF6F3] py-16">
+      {/* Left phone (partially hidden at bottom) */}
+      <div className="hidden md:block absolute left-0 bottom-[-80px]">
         <div className="relative w-[220px] h-[440px] bg-white rounded-[2.5rem] border-[6px] border-gray-800 shadow-xl rotate-[-6deg] overflow-hidden">
           <div className="absolute top-2 left-1/2 -translate-x-1/2 w-20 h-1.5 bg-gray-500 rounded-full" />
           <div className="p-5 mt-8 text-center">
@@ -20,8 +20,8 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Right phone */}
-      <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2">
+      {/* Right phone (partially hidden at bottom) */}
+      <div className="hidden md:block absolute right-0 bottom-[-80px]">
         <div className="relative w-[240px] h-[460px] bg-white rounded-[2.5rem] border-[6px] border-gray-800 shadow-xl rotate-[6deg] overflow-hidden">
           <div className="absolute top-2 left-1/2 -translate-x-1/2 w-20 h-1.5 bg-gray-500 rounded-full" />
           <div className="p-5 mt-8">
@@ -81,7 +81,7 @@ export default function Hero() {
         </div>
 
         {/* Stats Section */}
-        <section className=" py-12 mt-12 rounded-2xl shadow-sm w-3/4">
+        <section className="py-12 mt-80 rounded-2xl shadow-sm w-3/4">
           <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
             <div>
               <h3 className="text-3xl font-bold text-black-600">15k+</h3>
